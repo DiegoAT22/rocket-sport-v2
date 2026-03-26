@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Rocket Sport — Construcción e instalación de canchas de pádel profesionales en la ZMG. Instalación en 5 días hábiles, envío gratis en Guadalajara.">
+    <title>Rocket Sport — Canchas de Pádel Profesionales</title>
+    <link rel="icon" type="image/png" href="../imagenes/logo_RocketSport.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/estilo.css">
+
+    <!-- Scripts (defer) -->
+    <script defer src="../javascript/navbar.js"></script>
+    <script defer src="../javascript/inicio.js"></script>
+</head>
+
+<body>
+
+    <!-- ═══ NAVBAR (inyectado por navbar.js) ═══════════════════════════════ -->
+
+    <!-- ═══ HERO SECTION ═══════════════════════════════════════════════════ -->
+    <section class="hero-section">
+        <video class="hero-video" src="../videos/Rocket Padel(1).mp4" autoplay loop muted playsinline style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; opacity: 0.7; pointer-events: none;"></video>
+        <div class="hero-glow"></div>
+
+        <div class="hero-center">
+            <p class="hero-eyebrow">Canchas de Pádel Profesionales</p>
+
+            <div class="hero-title-wrapper">
+                <!-- Línea 1: palabras rotativas -->
+                <div class="hero-title-line" id="heroLine1"
+                    style="position:relative; min-height:1.1em; width:100%; display:flex; align-items:center; justify-content:center;">
+                    <span class="palabra">CONSTRUIMOS</span>
+                    <span class="palabra">DISEÑAMOS</span>
+                    <span class="palabra">CREAMOS</span>
+                </div>
+                <!-- Línea 2: acento shimmer -->
+                <h1 class="hero-title-line hero-title-accent" id="heroLine2">TU CANCHA</h1>
+            </div>
+
+            <p class="hero-subtitle">
+                Instalación profesional en <strong>5 días hábiles</strong>.
+                Envío gratis en la ZMG.
+            </p>
+
+            <a href="#inicio-scroll" class="hero-cta" id="heroCta">
+                <span class="hero-cta-text">Ver la cancha</span>
+                <span class="hero-cta-arrow">→</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- ═══ BARRA HORIZONTAL — Precio / Instalación / Tiempo ════════════════ -->
+    <div class="sep-left-bar">
+        <div class="sep-card">
+            <h4 class="sep-card-title">Precio cancha</h4>
+            <p class="sep-card-text"><strong>$<span data-counter="350000">350,000</span> MXN</strong> netos.<br>
+                Envío gratis dentro de la ZMG.</p>
+        </div>
+        <div class="sep-card">
+            <h4 class="sep-card-title">Instalación</h4>
+            <p class="sep-card-text">Costo adicional de <strong>$<span data-counter="35000">35,000</span>
+                    MXN</strong>.
+                Incluye mano de obra especializada y materiales de montaje.</p>
+        </div>
+        <div class="sep-card">
+            <h4 class="sep-card-title">Lista en 5 días</h4>
+            <p class="sep-card-text">Tu cancha completamente montada y operativa en tan solo
+                <strong>5 días hábiles</strong>.
+            </p>
+        </div>
+    </div>
+
+    <!-- ═══ WAVE DIVIDER — Hero → Scroll ═══════════════════════════════════ -->
+    <div class="wave-divider wave-divider--hero">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" preserveAspectRatio="none">
+            <path d="M0,0 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="var(--bg-deep)" />
+        </svg>
+    </div>
+
+    <!-- ═══ ANIMACIÓN SCROLL — CANCHA ══════════════════════════════════════ -->
+    <main id="inicio-scroll">
+        <img src="../frame27/ezgif-frame-001.png" alt="Cancha">
+
+        <!-- TIMELINE OVERLAY -->
+        <div class="timeline-overlay" id="timelineOverlay">
+            <button class="timeline-toggle" id="timelineToggle" title="Ocultar/Mostrar">&#9654;</button>
+
+            <div class="timeline-backdrop">
+                <div class="tl-backdrop-panel tl-panel-1"></div>
+                <div class="tl-backdrop-panel tl-panel-2"></div>
+                <div class="tl-backdrop-panel tl-panel-3"></div>
+            </div>
+
+            <div class="timeline-item" data-index="0">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-tag">Celular</span>
+                    <h3><a href="tel:+525642377562">56 4237 7562</a></h3>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-index="1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-tag">Correo electrónico</span>
+                    <h3><a href="mailto:jpbm@rocketsport.mx">jpbm@rocketsport.mx</a></h3>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-index="2">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-tag">WhatsApp</span>
+                    <h3><a href="https://api.whatsapp.com/send?phone=5215642377562" target="_blank"
+                            rel="noopener">Enviar mensaje</a></h3>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-index="3">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-tag">Messenger</span>
+                    <h3><a href="https://www.facebook.com/profile.php?id=61577158997200" target="_blank"
+                            rel="noopener">Ir a Messenger</a></h3>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ═══ WAVE DIVIDER — Scroll → Separador ═══════════════════════════════ -->
+    <div class="wave-divider wave-divider--sep">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" preserveAspectRatio="none">
+            <path d="M0,40 C240,0 480,80 720,40 C960,0 1200,80 1440,40 L1440,0 L0,0 Z" fill="var(--bg-deep)" />
+        </svg>
+    </div>
+
+    <!-- ═══ SEPARADOR (expandido) ════════════════════════════════════════ -->
+    <div class="section-separator">
+
+        <!-- Centro: Beneficios diseñado -->
+        <div class="sep-center">
+            <div class="sep-benefits-card">
+                <p class="sep-benefits-eyebrow">¿Por qué elegir pádel?</p>
+                <h3 class="sep-benefits-title">Beneficios de<br><span>invertir en Pádel</span></h3>
+                <ul class="sep-benefits-list">
+                    <li>
+                        <span class="sep-benefit-icon">&#9650;</span>
+                        <div>
+                            <strong>Rápido Retorno de Inversión</strong>
+                            <p>Canchas con alta demanda y ocupación constante</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="sep-benefit-icon">&#9733;</span>
+                        <div>
+                            <strong>Alto Potencial de Rentabilidad</strong>
+                            <p>El deporte más rentable por metro cuadrado</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="sep-benefit-icon">&#9998;</span>
+                        <div>
+                            <strong>Deporte en Pleno Crecimiento</strong>
+                            <p>Millones de jugadores nuevos cada año</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="sep-benefit-icon">&#10003;</span>
+                        <div>
+                            <strong>Clientes Fieles y Recurrentes</strong>
+                            <p>Comunidad sólida que vuelve semana a semana</p>
+                        </div>
+                    </li>
+                </ul>
+                <p class="sep-benefits-footer">Y de invertir en <strong>ROCKET SPORT</strong></p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

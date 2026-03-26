@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .sticky {
+      position: sticky;
+      top: 0;          /* Punto donde se va a pegar */
+      background: white;
+      padding: 15px;
+      border: 1px solid #ccc;
+      z-index: 10;     /* Para que no quede detrás de otros elementos */
+    }
+
+    .contenido {
+      height: 1500px;  /* Solo para simular scroll */
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="sticky">
+    Soy un div sticky
+  </div>
+
+  <div class="contenido">
+    Mucho contenido aquí para hacer scroll...
+  </div>
+
+</body>
+</html>

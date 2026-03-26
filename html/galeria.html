@@ -1,0 +1,784 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galería — Rocket Sport</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="../css/navbar.css" />
+    <link rel="stylesheet" href="../css/estilo.css" />
+    <link rel="stylesheet" href="../css/galeria.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script src="../javascript/navbar.js" defer></script>
+    <script src="../javascript/galeria.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ═══ NAVBAR ═══ -->
+    <div id="navbar-placeholder"></div>
+
+    <!-- ═══════════════════════════════════════════════════════
+       1. PAGE HERO
+  ════════════════════════════════════════════════════════════ -->
+    <section class="page-hero">
+        <div class="page-hero-content">
+            <span class="page-hero-eyebrow">Proyectos Reales</span>
+            <h1 class="page-hero-title">Galería de <span class="rs-accent-text">Obra</span></h1>
+            <p class="page-hero-sub">Canchas terminadas, proceso de instalación y clientes que ya disfrutan de su cancha
+                de pádel.</p>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+       2. RANCHO CONTENTO — PROYECTO DESTACADO
+  ════════════════════════════════════════════════════════════ -->
+    <section class="gal-cliente-section">
+        <div class="gal-section-glow"></div>
+
+        <div class="gal-cliente-header">
+            <span class="page-hero-eyebrow">Proyecto Destacado</span>
+            <h2 class="gal-section-title">Rancho Contento</h2>
+            <p class="gal-section-sub">Una cancha completa instalada para un cliente privado. Fotografía profesional del
+                resultado final.</p>
+        </div>
+
+        <div class="gal-cliente-strip-wrap">
+            <div class="gal-cliente-strip" id="ranchoStrip">
+
+                <!-- 13 original items -->
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="0">
+                    <img src="../imagenes/Rancho_contento/FEL07083.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="1">
+                    <img src="../imagenes/Rancho_contento/FEL07091.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="2">
+                    <img src="../imagenes/Rancho_contento/FEL07093.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="3">
+                    <img src="../imagenes/Rancho_contento/FEL07094.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="4">
+                    <img src="../imagenes/Rancho_contento/FEL07095.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="5">
+                    <img src="../imagenes/Rancho_contento/FEL07096.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="6">
+                    <img src="../imagenes/Rancho_contento/FEL07097.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="7">
+                    <img src="../imagenes/Rancho_contento/FEL07098.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="8">
+                    <img src="../imagenes/Rancho_contento/FEL07099.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="9">
+                    <img src="../imagenes/Rancho_contento/FEL07100.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="10">
+                    <img src="../imagenes/Rancho_contento/FEL07101.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="11">
+                    <img src="../imagenes/Rancho_contento/FEL07102.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="12">
+                    <img src="../imagenes/Rancho_contento/FEL07106.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+
+                <!-- Duplicate set for seamless marquee -->
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="0" aria-hidden="true">
+                    <img src="../imagenes/Rancho_contento/FEL07083.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="1" aria-hidden="true">
+                    <img src="../imagenes/Rancho_contento/FEL07091.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="2" aria-hidden="true">
+                    <img src="../imagenes/Rancho_contento/FEL07093.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="3" aria-hidden="true">
+                    <img src="../imagenes/Rancho_contento/FEL07094.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="4" aria-hidden="true">
+                    <img src="../imagenes/Rancho_contento/FEL07095.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="5" aria-hidden="true">
+                    <img src="../imagenes/Rancho_contento/FEL07096.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="6" aria-hidden="true">
+                    <img src="../imagenes/Rancho_contento/FEL07097.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="7" aria-hidden="true">
+                    <img src="../imagenes/Rancho_contento/FEL07098.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="8" aria-hidden="true">
+                    <img src="../imagenes/Rancho_contento/FEL07099.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="9" aria-hidden="true">
+                    <img src="../imagenes/Rancho_contento/FEL07100.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="10" aria-hidden="true">
+                    <img src="../imagenes/Rancho_contento/FEL07101.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="11" aria-hidden="true">
+                    <img src="../imagenes/Rancho_contento/FEL07102.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+                <div class="gal-strip-item" data-lightbox-group="rancho" data-index="12" aria-hidden="true">
+                    <img src="../imagenes/Rancho_contento/FEL07106.jpg" alt="Rancho Contento — cancha de pádel"
+                        loading="lazy">
+                    <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span></div>
+                </div>
+
+            </div><!-- /#ranchoStrip -->
+        </div><!-- /.gal-cliente-strip-wrap -->
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+       3. VIDEOS DE OBRA
+  ════════════════════════════════════════════════════════════ -->
+    <section class="vid-section">
+        <div class="vid-glow"></div>
+
+        <div class="vid-header">
+            <span class="page-hero-eyebrow">En movimiento</span>
+            <h2 class="vid-title">Videos de Obra</h2>
+        </div>
+
+        <div class="vid-carousel" id="vidCarousel">
+            <button class="vid-btn vid-btn--prev" id="vidPrev" aria-label="Anterior">&#10094;</button>
+
+            <div class="vid-track-wrap">
+                <div class="vid-track" id="vidTrack">
+
+                    <div class="vid-slide">
+                        <div class="vid-wrapper">
+                            <video
+                                src="../imagenes/Canchas_Instaladas/Copia de WhatsApp Video 2026-03-25 at 13.49.15 (1).mp4"
+                                muted loop playsinline preload="metadata"></video>
+                        </div>
+                        <div class="vid-info">
+                            <p class="vid-name">Cancha Instalada</p>
+                            <p class="vid-desc">Resultado final de cancha instalada con acabado profesional.</p>
+                        </div>
+                    </div>
+
+                    <div class="vid-slide">
+                        <div class="vid-wrapper">
+                            <video src="../imagenes/Proceso/Copia de WhatsApp Video 2026-03-25 at 13.49.15.mp4" muted
+                                loop playsinline preload="metadata"></video>
+                        </div>
+                        <div class="vid-info">
+                            <p class="vid-name">Proceso de Construcción</p>
+                            <p class="vid-desc">Documentación del proceso de construcción e instalación de la cancha.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="vid-slide">
+                        <div class="vid-wrapper">
+                            <video src="../imagenes/Proceso/Copia de WhatsApp Video 2026-03-25 at 13.49.17.mp4" muted
+                                loop playsinline preload="metadata"></video>
+                        </div>
+                        <div class="vid-info">
+                            <p class="vid-name">Montaje de Estructura</p>
+                            <p class="vid-desc">Montaje y armado de la estructura metálica de la cancha.</p>
+                        </div>
+                    </div>
+
+                    <div class="vid-slide">
+                        <div class="vid-wrapper">
+                            <video src="../videos/video_resultado_cancha.mp4" muted loop playsinline
+                                preload="metadata"></video>
+                        </div>
+                        <div class="vid-info">
+                            <p class="vid-name">Resultado Final</p>
+                            <p class="vid-desc">Vista completa del resultado final de la cancha terminada.</p>
+                        </div>
+                    </div>
+
+                    <div class="vid-slide">
+                        <div class="vid-wrapper">
+                            <video src="../videos/video_canchas_construccion.mp4" muted loop playsinline
+                                preload="metadata"></video>
+                        </div>
+                        <div class="vid-info">
+                            <p class="vid-name">Construcción Completa</p>
+                            <p class="vid-desc">Proceso completo de construcción desde los cimientos hasta el acabado.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="vid-slide">
+                        <div class="vid-wrapper">
+                            <video src="../videos/render_cancha.mp4" muted loop playsinline preload="metadata"></video>
+                        </div>
+                        <div class="vid-info">
+                            <p class="vid-name">Render 3D</p>
+                            <p class="vid-desc">Visualización 3D de la cancha de pádel antes de su construcción.</p>
+                        </div>
+                    </div>
+
+                </div><!-- /#vidTrack -->
+            </div><!-- /.vid-track-wrap -->
+
+            <button class="vid-btn vid-btn--next" id="vidNext" aria-label="Siguiente">&#10095;</button>
+        </div><!-- /#vidCarousel -->
+
+        <div class="vid-dots" id="vidDots"></div>
+
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+       4. GALERÍA FILTRABLE — PROYECTOS REALIZADOS
+  ════════════════════════════════════════════════════════════ -->
+    <section class="gal-proyectos">
+        <div class="gal-section-glow"></div>
+
+        <div class="gal-section-header">
+            <span class="page-hero-eyebrow">Nuestro trabajo</span>
+            <h2 class="gal-section-title">Proyectos Realizados</h2>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="gal-filters">
+            <button class="gal-filter is-active" data-filter="all">
+                <span class="gal-filter-count">60+</span>
+                <span class="gal-filter-label">Todos</span>
+            </button>
+            <button class="gal-filter" data-filter="canchas">
+                <span class="gal-filter-count">11</span>
+                <span class="gal-filter-label">Canchas<br>Terminadas</span>
+            </button>
+            <button class="gal-filter" data-filter="proceso">
+                <span class="gal-filter-count">43</span>
+                <span class="gal-filter-label">Proceso de<br>Instalación</span>
+            </button>
+            <button class="gal-filter" data-filter="bases">
+                <span class="gal-filter-count">6</span>
+                <span class="gal-filter-label">Bases de<br>Concreto</span>
+            </button>
+        </div>
+
+        <!-- Photo Grid -->
+        <div class="gal-grid" id="galGrid">
+
+            <!-- ── CANCHAS TERMINADAS (11) ── -->
+            <div class="gal-item" data-category="canchas">
+                <img src="../imagenes/Canchas_Instaladas/Copia de WhatsApp Image 2026-03-25 at 13.49.14 (1).jpeg"
+                    alt="Cancha terminada" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Canchas</span></div>
+            </div>
+            <div class="gal-item" data-category="canchas">
+                <img src="../imagenes/Canchas_Instaladas/Copia de WhatsApp Image 2026-03-25 at 13.49.14 (2).jpeg"
+                    alt="Cancha terminada" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Canchas</span></div>
+            </div>
+            <div class="gal-item" data-category="canchas">
+                <img src="../imagenes/Canchas_Instaladas/Copia de WhatsApp Image 2026-03-25 at 13.49.15 (6).jpeg"
+                    alt="Cancha terminada" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Canchas</span></div>
+            </div>
+            <div class="gal-item" data-category="canchas">
+                <img src="../imagenes/Canchas_Instaladas/Copia de WhatsApp Image 2026-03-25 at 13.49.15 (7).jpeg"
+                    alt="Cancha terminada" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Canchas</span></div>
+            </div>
+            <div class="gal-item" data-category="canchas">
+                <img src="../imagenes/Canchas_Instaladas/Copia de WhatsApp Image 2026-03-25 at 13.49.15 (8).jpeg"
+                    alt="Cancha terminada" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Canchas</span></div>
+            </div>
+            <div class="gal-item" data-category="canchas">
+                <img src="../imagenes/Canchas_Instaladas/Copia de WhatsApp Image 2026-03-25 at 13.49.15 (9).jpeg"
+                    alt="Cancha terminada" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Canchas</span></div>
+            </div>
+            <div class="gal-item" data-category="canchas">
+                <img src="../imagenes/Canchas_Instaladas/Copia de WhatsApp Image 2026-03-25 at 13.49.15 (10).jpeg"
+                    alt="Cancha terminada" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Canchas</span></div>
+            </div>
+            <div class="gal-item" data-category="canchas">
+                <img src="../imagenes/Canchas_Instaladas/Copia de WhatsApp Image 2026-03-25 at 13.49.15 (11).jpeg"
+                    alt="Cancha terminada" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Canchas</span></div>
+            </div>
+            <div class="gal-item" data-category="canchas">
+                <img src="../imagenes/Canchas_Instaladas/Copia de WhatsApp Image 2026-03-25 at 13.49.16.jpeg"
+                    alt="Cancha terminada" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Canchas</span></div>
+            </div>
+            <div class="gal-item" data-category="canchas">
+                <img src="../imagenes/Canchas_Instaladas/Copia de WhatsApp Image 2026-03-25 at 13.49.17 (5).jpeg"
+                    alt="Cancha terminada" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Canchas</span></div>
+            </div>
+            <div class="gal-item" data-category="canchas">
+                <img src="../imagenes/Canchas_Instaladas/Copia de WhatsApp Image 2026-03-25 at 13.49.17 (9).jpeg"
+                    alt="Cancha terminada" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Canchas</span></div>
+            </div>
+
+            <!-- ── PROCESO DE INSTALACIÓN (43) ── -->
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.14 (1).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.14 (3).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.14 (4).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.14 (5).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.14 (6).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.14 (7).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.15 (1).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.15 (2).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.15 (3).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.15 (4).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.16 (1).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.16 (2).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.16 (3).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.16 (4).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.16 (5).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.16 (6).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.16 (7).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.16 (8).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.16 (9).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.16 (10).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.16 (11).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.17 (6).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.17 (7).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.17 (8).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.17 (10).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.18.jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.18 (3).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.18 (4).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.18 (5).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.18 (6).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.18 (7).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.18 (8).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.18 (9).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.18 (10).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.18 (11).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.18 (12).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.19.jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.19 (1).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.19 (2).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.19 (3).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.19 (4).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.19 (5).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+            <div class="gal-item" data-category="proceso">
+                <img src="../imagenes/Proceso/Copia de WhatsApp Image 2026-03-25 at 13.49.19 (6).jpeg"
+                    alt="Proceso de instalación" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span
+                        class="gal-tag">Proceso</span></div>
+            </div>
+
+            <!-- ── BASES DE CONCRETO (6) ── -->
+            <div class="gal-item" data-category="bases">
+                <img src="../imagenes/Planchas_Cemento/Copia de WhatsApp Image 2026-03-25 at 13.49.17 (1).jpeg"
+                    alt="Base de concreto" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span class="gal-tag">Bases</span>
+                </div>
+            </div>
+            <div class="gal-item" data-category="bases">
+                <img src="../imagenes/Planchas_Cemento/Copia de WhatsApp Image 2026-03-25 at 13.49.17 (2).jpeg"
+                    alt="Base de concreto" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span class="gal-tag">Bases</span>
+                </div>
+            </div>
+            <div class="gal-item" data-category="bases">
+                <img src="../imagenes/Planchas_Cemento/Copia de WhatsApp Image 2026-03-25 at 13.49.17 (3).jpeg"
+                    alt="Base de concreto" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span class="gal-tag">Bases</span>
+                </div>
+            </div>
+            <div class="gal-item" data-category="bases">
+                <img src="../imagenes/Planchas_Cemento/Copia de WhatsApp Image 2026-03-25 at 13.49.17 (4).jpeg"
+                    alt="Base de concreto" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span class="gal-tag">Bases</span>
+                </div>
+            </div>
+            <div class="gal-item" data-category="bases">
+                <img src="../imagenes/Planchas_Cemento/Copia de WhatsApp Image 2026-03-25 at 13.49.18 (1).jpeg"
+                    alt="Base de concreto" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span class="gal-tag">Bases</span>
+                </div>
+            </div>
+            <div class="gal-item" data-category="bases">
+                <img src="../imagenes/Planchas_Cemento/Copia de WhatsApp Image 2026-03-25 at 13.49.18 (2).jpeg"
+                    alt="Base de concreto" loading="lazy">
+                <div class="gal-item-overlay"><span class="gal-expand">&#10562;</span><span class="gal-tag">Bases</span>
+                </div>
+            </div>
+
+        </div><!-- /#galGrid -->
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+       5. LOGOS DE CLIENTES
+  ════════════════════════════════════════════════════════════ -->
+    <section class="gal-logos-section">
+        <div class="gal-logos-header">
+            <span class="page-hero-eyebrow">Confían en nosotros</span>
+            <h2 class="gal-section-title">Nuestros Clientes</h2>
+        </div>
+        <div class="gal-logos-grid">
+            <div class="gal-logo-card">
+                <p class="gal-logo-name">Rancho Contento</p>
+                <p class="gal-logo-location">Jalisco, México</p>
+            </div>
+            <div class="gal-logo-card gal-logo-card--placeholder">
+                <p class="gal-logo-placeholder-text"></p>
+            </div>
+            <div class="gal-logo-card gal-logo-card--placeholder">
+                <p class="gal-logo-placeholder-text"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+       6. MAPA — NUESTRA UBICACIÓN
+  ════════════════════════════════════════════════════════════ -->
+    <section class="gal-mapa-section">
+        <div class="gal-section-glow"></div>
+
+        <div class="gal-mapa-header">
+            <span class="page-hero-eyebrow">Dónde estamos</span>
+            <h2 class="gal-section-title">Nuestra Ubicación</h2>
+        </div>
+
+        <div class="gal-mapa-wrap">
+            <iframe
+                src="https://maps.google.com/maps?q=Av.+Am%C3%A9ricas+568,+Zapopan,+Jalisco,+Mexico&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade" title="Ubicación Rocket Sport">
+            </iframe>
+        </div>
+
+        <div class="gal-mapa-info">
+            <div class="gal-info-item">
+                <span class="gal-info-icon">&#128205;</span>
+                <div>
+                    <strong>Dirección</strong>
+                    <p>Av. Américas #568,<br>Zapopan, Jalisco, México</p>
+                </div>
+            </div>
+            <div class="gal-info-item">
+                <span class="gal-info-icon">&#128222;</span>
+                <div>
+                    <strong>Teléfono</strong>
+                    <p><a href="tel:+523317654321">+52 33 1765 4321</a></p>
+                </div>
+            </div>
+            <div class="gal-info-item">
+                <span class="gal-info-icon">&#9993;&#65039;</span>
+                <div>
+                    <strong>Correo</strong>
+                    <p><a href="mailto:contacto@rocketsport.mx">contacto@rocketsport.mx</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="spec-cta-section">
+        <div class="spec-cta-glow"></div>
+        <div class="spec-cta-content">
+            <span class="page-hero-eyebrow">¿Te convenciste?</span>
+            <h2 class="spec-cta-title">Construimos la tuya</h2>
+            <p class="spec-cta-sub">Cotiza tu cancha de pádel hoy mismo. Instalación profesional, materiales de primera
+                y garantía total.</p>
+            <a href="https://wa.me/523317654321?text=Hola%2C%20me%20interesa%20cotizar%20una%20cancha%20de%20p%C3%A1del."
+                class="rs-btn rs-btn--primary" target="_blank" rel="noopener noreferrer">
+                Cotizar por WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+       LIGHTBOX
+  ════════════════════════════════════════════════════════════ -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&#x2715;</button>
+        <button class="lightbox-prev" id="lightboxPrev">&#10094;</button>
+        <div class="lightbox-img-wrap">
+            <img src="" alt="" id="lightboxImg">
+        </div>
+        <button class="lightbox-next" id="lightboxNext">&#10095;</button>
+    </div>
+
+</body>
+
+</html>

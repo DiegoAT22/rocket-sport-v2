@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc -l \"/c/Users/diego/OneDrive/Documentos/Uag/Rocket Sport/javascript\"/*.js)",
+      "Bash(python3 -c \"print\\(''hello''\\)\")"
+    ]
+  }
+}

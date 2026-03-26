@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estructura de PÃ¡gina</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<div class="carousel">
+    <input type="radio" name="slider" id="s1" checked>
+    <div class="slide content-1">
+        <div class="top-bg"></div>
+        <div class="center-obj">
+            <img src="../imagenes/productos-fondo-1/ATV o CUATRIMOTO SUNL 110 CCsf.png" alt="ATV Sunl">
+        </div>
+        <div class="bottom-body"></div>
+    </div>
+
+    <input type="radio" name="slider" id="s2">
+    <div class="slide content-2">
+        <div class="top-bg"></div>
+        <div class="center-obj">
+            <img src="../imagenes/productos-fondo-1/ARENERO GO KART SUNL 200CCsf.png" alt="Go Kart Sunl">
+        </div>
+        <div class="bottom-body"></div>
+    </div>
+
+    <input type="radio" name="slider" id="s3">
+    <div class="slide content-3">
+        <div class="top-bg"></div>
+        <div class="center-obj">
+            <img src="../imagenes/productos-fondo-1/MINI CROSS SUNL-L 50CCsf.png" alt="Mini Cross Sunl">
+        </div>
+        <div class="bottom-body"></div>
+    </div>
+</div>
+
+<!-- Spacer/Separator from Carousel to Catalog with Sticky Logo -->
+<div class="catalog-separator">
+    <div class="sticky-logo-container">
+        <img src="../imagenes/logo/logo_sinfondo.png" alt="SunL Logo" class="sticky-logo">
+    </div>
+</div>
+
+<!-- ========== CATALOGO ========== -->
+<section id="catalogo" style="background-color: #1a1a1a; padding: 2rem 1rem 5rem 1rem;">
+
+    <!-- Header -->
+    <div style="max-width: 80rem; margin: 0 auto; text-align: center; margin-bottom: 3rem;">
+        <div style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin-bottom: 1rem;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="#e87c2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                    d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-2-3.86-2-6 0 4.5 5 2.8 6 8 .5-2.5 1-4 2-5.5.5 4-2 8-2 8a2.5 2.5 0 0 0 2.5 2.5" />
+            </svg>
+            <span
+                style="font-size: 0.75rem; letter-spacing: 0.3em; text-transform: uppercase; color: #999; font-family: monospace;">Nuestro
+                inventario</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="#e87c2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                    d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-2-3.86-2-6 0 4.5 5 2.8 6 8 .5-2.5 1-4 2-5.5.5 4-2 8-2 8a2.5 2.5 0 0 0 2.5 2.5" />
+            </svg>
+        </div>
+        <h2
+            style="font-family: 'Oswald', sans-serif; font-size: clamp(2.25rem, 5vw, 3.75rem); font-weight: 900; color: #f0f0f0; letter-spacing: -0.02em;">
+            CATALOGO</h2>
+        <p
+            style="color: #999; margin-top: 1rem; max-width: 36rem; margin-left: auto; margin-right: auto; line-height: 1.6;">
+            Explora nuestra linea completa de vehiculos y accesorios. Encuentra lo que necesitas para tu proxima
+            aventura.
+        </p>
+    </div>
+
+    <!-- Grid de categorias -->
+    <div style="max-width: 80rem; margin: 0 auto;">
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem;">
+
+            <!-- Areneros o Go Karts -->
+            <article class="catalog-card" onclick="">
+                <div class="catalog-card-inner">
+                    <img src="../imagenes/categoria/Arenero o GoKart.png" alt="Areneros o Go Karts" />
+                    <div class="catalog-overlay"></div>
+                    <div class="catalog-hover-circle">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14" />
+                            <path d="m12 5 7 7-7 7" />
+                        </svg>
+                    </div>
+                    <div class="catalog-text">
+                        <h3>Areneros o Go Karts</h3>
+                        <p>Diversion y adrenalina en cada recorrido</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- ATV o Cuatrimotos -->
+            <article class="catalog-card" onclick="">
+                <div class="catalog-card-inner">
+                    <img src="../imagenes/categoria/ATV o Cuatrimoto.png" alt="ATV o Cuatrimotos" />
+                    <div class="catalog-overlay"></div>
+                    <div class="catalog-hover-circle">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14" />
+                            <path d="m12 5 7 7-7 7" />
+                        </svg>
+                    </div>
+                    <div class="catalog-text">
+                        <h3>ATV o Cuatrimotos</h3>
+                        <p>Explora terrenos desafiantes con estilo y potencia</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Minimotos -->
+            <article class="catalog-card" onclick="">
+                <div class="catalog-card-inner">
+                    <img src="../imagenes/categoria/Minimoto.png" alt="Minimotos" />
+                    <div class="catalog-overlay"></div>
+                    <div class="catalog-hover-circle">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14" />
+                            <path d="m12 5 7 7-7 7" />
+                        </svg>
+                    </div>
+                    <div class="catalog-text">
+                        <h3>Minimotos</h3>
+                        <p>Pequenas en tamano, grandes en diversion</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Motocarros -->
+            <article class="catalog-card" onclick="">
+                <div class="catalog-card-inner">
+                    <img src="../imagenes/categoria/Motocarros.png" alt="Motocarros" />
+                    <div class="catalog-overlay"></div>
+                    <div class="catalog-hover-circle">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14" />
+                            <path d="m12 5 7 7-7 7" />
+                        </svg>
+                    </div>
+                    <div class="catalog-text">
+                        <h3>Motocarros</h3>
+                        <p>Soluciones practicas y eficientes para tu negocio</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Motocicletas -->
+            <article class="catalog-card" onclick="">
+                <div class="catalog-card-inner">
+                    <img src="../imagenes/categoria/Motocicleta.png" alt="Motocicletas" />
+                    <div class="catalog-overlay"></div>
+                    <div class="catalog-hover-circle">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14" />
+                            <path d="m12 5 7 7-7 7" />
+                        </svg>
+                    </div>
+                    <div class="catalog-text">
+                        <h3>Motocicletas</h3>
+                        <p>Velocidad y rendimiento en cada viaje</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Mototaxis -->
+            <article class="catalog-card" onclick="">
+                <div class="catalog-card-inner">
+                    <img src="../imagenes/categoria/Mototaxi.png" alt="Mototaxis" />
+                    <div class="catalog-overlay"></div>
+                    <div class="catalog-hover-circle">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14" />
+                            <path d="m12 5 7 7-7 7" />
+                        </svg>
+                    </div>
+                    <div class="catalog-text">
+                        <h3>Mototaxis</h3>
+                        <p>Transporte comodo y economico para la ciudad</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Patin Electrico -->
+            <article class="catalog-card" onclick="">
+                <div class="catalog-card-inner">
+                    <img src="../imagenes/categoria/Patin electrico.png" alt="Patin Electrico" />
+                    <div class="catalog-overlay"></div>
+                    <div class="catalog-hover-circle">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14" />
+                            <path d="m12 5 7 7-7 7" />
+                        </svg>
+                    </div>
+                    <div class="catalog-text">
+                        <h3>Patin Electrico</h3>
+                        <p>Movilidad urbana moderna y ecologica</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- UTV o Tipo Razer -->
+            <article class="catalog-card" onclick="">
+                <div class="catalog-card-inner">
+                    <img src="../imagenes/categoria/UTV o Razer.png" alt="UTV o Tipo Razer" />
+                    <div class="catalog-overlay"></div>
+                    <div class="catalog-hover-circle">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14" />
+                            <path d="m12 5 7 7-7 7" />
+                        </svg>
+                    </div>
+                    <div class="catalog-text">
+                        <h3>UTV o Tipo Razer</h3>
+                        <p>La combinacion perfecta de tecnologia y aventura</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Accesorios -->
+            <article class="catalog-card" onclick="">
+                <div class="catalog-card-inner">
+                    <img src="../imagenes/categoria/Accesorio.png" alt="Accesorios" />
+                    <div class="catalog-overlay"></div>
+                    <div class="catalog-hover-circle">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14" />
+                            <path d="m12 5 7 7-7 7" />
+                        </svg>
+                    </div>
+                    <div class="catalog-text">
+                        <h3>Accesorios</h3>
+                        <p>Complementa tu experiencia con calidad y seguridad</p>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </div>
+
+    <!-- CTA Contacto -->
+    <div style="max-width: 80rem; margin: 4rem auto 0; text-align: center;">
+        <div style="background: #2a2a2a; border: 1px solid #3a3a3a; border-radius: 1rem; padding: 3rem;">
+            <h3
+                style="font-family: 'Oswald', sans-serif; font-size: clamp(1.5rem, 3vw, 1.875rem); font-weight: 700; color: #f0f0f0; margin-bottom: 0.75rem;">
+                No encuentras lo que buscas?</h3>
+            <p
+                style="color: #999; margin-bottom: 1.5rem; max-width: 28rem; margin-left: auto; margin-right: auto; line-height: 1.6;">
+                Contactanos y te ayudamos a encontrar el vehiculo perfecto para ti.</p>
+            <a href="#"
+                style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.75rem 2rem; background: #e87c2a; color: #1a1a1a; border-radius: 9999px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.875rem; text-decoration: none; box-shadow: 0 10px 25px rgba(232,124,42,0.25); transition: opacity 0.3s;">Contactar
+                Ahora</a>
+        </div>
+    </div>
+
+</section>
+
+
+
+<script>
+    let counter = 1;
+    setInterval(function () {
+        counter++;
+        if (counter > 3) counter = 1;
+        document.getElementById('s' + counter).checked = true;
+    }, 4000);
+</script>
+</body>
+
+</html>

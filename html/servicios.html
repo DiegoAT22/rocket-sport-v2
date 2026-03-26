@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Rocket Sport  Servicios de instalación, flete, plancha de concreto y catálogo de piezas individuales para canchas de pádel.">
+    <title>Servicios  Rocket Sport</title>
+    <link rel="icon" type="image/png" href="../imagenes/logo_RocketSport.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/estilo.css">
+    <link rel="stylesheet" href="../css/servicios.css">
+    <link rel="stylesheet" href="../css/catalogo.css">
+    <script defer src="../javascript/navbar.js"></script>
+    <script defer src="../javascript/servicios.js"></script>
+</head>
+
+<body>
+
+    <section class="hero-section" id="sv-cancha"
+        style="background: var(--bg-deep); height: 100vh; min-height: 600px; padding-top: var(--nav-height); overflow: hidden;">
+        <div class="hero-glow"></div>
+
+        <div class="hero-center">
+            <p class="hero-eyebrow">Rocket Sport</p>
+
+            <div class="hero-title-wrapper">
+                <div class="hero-title-line" id="svHeroLine1"
+                    style="position:relative; min-height:1.1em; width:100%; display:flex; align-items:center; justify-content:center; opacity:1; transform:none;">
+                    <span class="palabra">INSTALAMOS</span>
+                    <span class="palabra">ENTREGAMOS</span>
+                    <span class="palabra">GARANTIZAMOS</span>
+                </div>
+                <h1 class="hero-title-line hero-title-accent" id="svHeroLine2" style="opacity:1; transform:none;">TU CANCHA</h1>
+            </div>
+
+            <p class="hero-subtitle" style="max-width: 560px; opacity:1; transform:none;">
+                Todo lo que necesitas para tener tu cancha de p&aacute;del lista y operando.
+            </p>
+
+
+        </div>
+    </section>
+
+
+    <!--  CANCHA COMPLETA  -->
+    <section class="sv-section">
+        <div class="sv-section-glow"></div>
+        <div class="sv-header">
+            <p class="page-eyebrow">Paquete completo</p>
+            <h2 class="sv-title">Cancha Completa</h2>
+            <p class="sv-sub">La opción más conveniente. Todo incluido con precio preferencial.</p>
+        </div>
+
+        <div class="sv-cancha-card">
+            <div class="sv-cancha-info">
+                <span class="sv-badge">Paquete Completo</span>
+                <h3 class="sv-cancha-title">Todo incluido</h3>
+                <p class="sv-cancha-desc">Estructura metálica, paneles de cristal templado, red con poste, pasto
+                    artificial, iluminación LED y herrajes. La opción más conveniente con precio preferencial.</p>
+                <ul class="sv-cancha-list">
+                    <li>Estructura + cristal + red + pasto + LED</li>
+                    <li>Instalación en <strong>5 días hábiles</strong></li>
+                    <li>Envío gratis en la ZMG</li>
+                    <li>Precio cerrado sin sorpresas</li>
+                </ul>
+                <div class="sv-price-display">
+                    <span class="sv-price-label">Desde</span>
+                    <span class="sv-price-value">$350,000 <small>MXN</small></span>
+                </div>
+                <a href="https://api.whatsapp.com/send?phone=5215642377562" target="_blank" rel="noopener noreferrer"
+                    class="rs-btn">Solicitar cotización <span class="rs-btn-arrow"></span></a>
+            </div>
+            <div class="sv-cancha-img">
+                <img src="../imagenes/cancha_completa.png" alt="Cancha de pádel completa Rocket Sport" style="width:100%; height:100%; object-fit:cover; border-radius:16px;">
+            </div>
+        </div>
+    </section>
+
+    <!--  ANIMACIÓN SCROLL  LMPARA  -->
+    <main id="catalogo-scroll">
+        <img src="../frames_lamaparaR/ezgif-frame-001.png" alt="Lampara">
+    </main>
+
+    <!--  WAVE DIVIDER  -->
+    <div class="wave-divider wave-divider--sep">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" preserveAspectRatio="none">
+            <path d="M0,40 C240,0 480,80 720,40 C960,0 1200,80 1440,40 L1440,0 L0,0 Z" fill="var(--bg-deep)" />
+        </svg>
+    </div>
+
+    <!--  INTRO CATLOGO DE PIEZAS  -->
+    <section class="catalogo-intro">
+        <div class="catalogo-intro-content">
+            <p class="catalogo-eyebrow">Catálogo de piezas</p>
+            <h2 class="catalogo-intro-title">¿No necesitas la cancha completa?</h2>
+            <p class="catalogo-intro-text">
+                Ofrecemos cada componente por separado para que puedas renovar, reparar o
+                ampliar tu instalación existente. Todos los materiales son los mismos
+                que usamos en nuestras canchas completas  calidad profesional garantizada.
+            </p>
+        </div>
+    </section>
+
+    <!--  GRID DE PRODUCTOS  -->
+    <section class="productos-section">
+
+        <!-- Vigas de metal -->
+        <article class="producto-card" id="prod-vigas">
+            <div class="producto-img-wrapper">
+                <img src="../catalogo_imagenes/vigas_de_metal.png" alt="Vigas de metal galvanizado para cancha de pádel"
+                    class="producto-img">
+            </div>
+            <div class="producto-info">
+                <span class="producto-tag">Estructura</span>
+                <h3 class="producto-nombre">Vigas de Metal</h3>
+                <p class="producto-desc">
+                    Perfiles tubulares de acero galvanizado de alta resistencia. Diseñados
+                    para soportar las condiciones de uso intensivo de una cancha profesional.
+                    Compatible con instalaciones estándar de pádel.
+                </p>
+                <ul class="producto-specs">
+                    <li>Acero galvanizado en caliente</li>
+                    <li>Tratamiento anticorrosión</li>
+                    <li>Dimensiones estándar de cancha</li>
+                    <li>Incluye herrajes de ensamble</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- Panel de cristal templado -->
+        <article class="producto-card producto-card--reverse" id="prod-cristal">
+            <div class="producto-img-wrapper">
+                <img src="../catalogo_imagenes/Cristal.jpg" alt="Panel de cristal templado para cancha de pádel"
+                    class="producto-img">
+            </div>
+            <div class="producto-info">
+                <span class="producto-tag">Cerramiento</span>
+                <h3 class="producto-nombre">Panel de Cristal Templado</h3>
+                <p class="producto-desc">
+                    Paneles de vidrio templado de seguridad para las paredes laterales y
+                    traseras de la cancha. Alta transparencia para una mejor experiencia
+                    visual tanto para jugadores como espectadores.
+                </p>
+                <ul class="producto-specs">
+                    <li>Vidrio templado de seguridad</li>
+                    <li>Grosor: 10 mm</li>
+                    <li>Resistente a impactos de pelota</li>
+                    <li>Bordes pulidos y seguros</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- Red con poste -->
+        <article class="producto-card" id="prod-red">
+            <div class="producto-img-wrapper">
+                <img src="../catalogo_imagenes/red_poste.png" alt="Red con poste central para cancha de pádel"
+                    class="producto-img">
+            </div>
+            <div class="producto-info">
+                <span class="producto-tag">Red</span>
+                <h3 class="producto-nombre">Red con Poste</h3>
+                <p class="producto-desc">
+                    Red de pádel profesional con poste central de acero. Cumple con las
+                    dimensiones reglamentarias de la Federación Internacional de Pádel.
+                    Sistema de tensión fácil de ajustar.
+                </p>
+                <ul class="producto-specs">
+                    <li>Altura reglamentaria (88 cm centro / 92 cm laterales)</li>
+                    <li>Poste de acero pintado</li>
+                    <li>Cinta de borde incluida</li>
+                    <li>Sistema de tensión ajustable</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- Pasto artificial -->
+        <article class="producto-card producto-card--reverse" id="prod-pasto">
+            <div class="producto-img-wrapper">
+                <img src="../catalogo_imagenes/Padel-azul-diamante-azul.png"
+                    alt="Pasto artificial azul para cancha de pádel" class="producto-img">
+            </div>
+            <div class="producto-info">
+                <span class="producto-tag">Superficie</span>
+                <h3 class="producto-nombre">Pasto Artificial</h3>
+                <p class="producto-desc">
+                    Superficie de pasto artificial de alta densidad, específica para pádel.
+                    Disponible en varios colores. Relleno de arena de cuarzo incluido para
+                    el amortiguamiento y agarre óptimos.
+                </p>
+                <ul class="producto-specs">
+                    <li>Fibra monofilamento de polietileno</li>
+                    <li>Pile height: 12 mm</li>
+                    <li>Relleno de arena de cuarzo</li>
+                    <li>Varios colores disponibles</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- Sistema LED -->
+        <article class="producto-card" id="prod-iluminacion">
+            <div class="producto-img-wrapper">
+                <img src="../catalogo_imagenes/farol.jpg" alt="Sistema de iluminación LED para cancha de pádel"
+                    class="producto-img">
+            </div>
+            <div class="producto-info">
+                <span class="producto-tag">Iluminación</span>
+                <h3 class="producto-nombre">Sistema LED</h3>
+                <p class="producto-desc">
+                    Sistema de iluminación LED de alta eficiencia diseñado para canchas de
+                    pádel. Iluminación uniforme sin sombras ni deslumbramientos. Bajo consumo
+                    energético y larga vida útil.
+                </p>
+                <ul class="producto-specs">
+                    <li>Luminarias LED de alta potencia</li>
+                    <li>Color de luz: 5000K (blanco neutro)</li>
+                    <li>Nivel de iluminación: 300500 lux</li>
+                    <li>Vida útil: +50,000 horas</li>
+                </ul>
+            </div>
+        </article>
+
+
+    </section>
+
+    <!--  SERVICIOS DE INSTALACIÓN Y LOGSTICA  -->
+    <section class="sv-section sv-section--alt">
+        <div class="sv-section-glow"></div>
+        <div class="sv-header">
+            <p class="page-eyebrow">Logística y montaje</p>
+            <h2 class="sv-title">Instalación y Flete</h2>
+            <p class="sv-sub">Llevamos tu cancha hasta donde estés y la montamos en tiempo récord.</p>
+        </div>
+
+        <div class="sv-logistica-grid">
+            <div class="sv-logistica-card">
+                <div class="sv-logistica-icon"></div>
+                <h3 class="sv-logistica-title">Servicio de Instalación</h3>
+                <p class="sv-logistica-desc">Mano de obra especializada para el montaje completo de tu cancha. Incluye
+                    supervisión técnica y materiales de instalación.</p>
+                <div class="sv-logistica-precio">
+                    <span>Desde <strong>$35,000 MXN</strong></span>
+                    <small>Zona Metropolitana de Guadalajara</small>
+                </div>
+                <a href="https://api.whatsapp.com/send?phone=5215642377562&text=Hola%2C%20me%20interesa%20cotizar%20instalaci%C3%B3n"
+                    target="_blank" rel="noopener noreferrer" class="sv-pieza-cta">Cotizar instalación </a>
+            </div>
+
+            <div class="sv-logistica-card">
+                <div class="sv-logistica-icon"></div>
+                <h3 class="sv-logistica-title">Servicio de Flete</h3>
+                <p class="sv-logistica-desc">Transporte de materiales a tu ubicación. El costo varía según distancia y
+                    zona. Envío gratis dentro de la ZMG en paquete completo.</p>
+                <div class="sv-logistica-precio">
+                    <span><strong>Cotiza tu flete</strong></span>
+                    <small>Precio aproximado según código postal</small>
+                </div>
+                <a href="https://api.whatsapp.com/send?phone=5215642377562&text=Hola%2C%20me%20interesa%20cotizar%20flete%20a%20mi%20CP"
+                    target="_blank" rel="noopener noreferrer" class="sv-pieza-cta">Cotizar flete </a>
+            </div>
+
+            <div class="sv-logistica-card">
+                <div class="sv-logistica-icon"></div>
+                <h3 class="sv-logistica-title">Plancha de Concreto</h3>
+                <p class="sv-logistica-desc">¿Necesitas preparar la base? Cotizamos la plancha de concreto según las
+                    especificaciones técnicas requeridas para tu cancha.</p>
+                <div class="sv-logistica-precio">
+                    <span><strong>Consultar especificaciones</strong></span>
+                    <small>Al comprar se proporcionan las fichas técnicas</small>
+                </div>
+                <a href="https://api.whatsapp.com/send?phone=5215642377562&text=Hola%2C%20me%20interesa%20cotizar%20plancha%20de%20concreto"
+                    target="_blank" rel="noopener noreferrer" class="sv-pieza-cta">Cotizar plancha </a>
+            </div>
+        </div>
+    </section>
+
+    <!--  CTA FINAL  -->
+    <section class="catalogo-cta-section">
+        <div class="catalogo-cta-content">
+            <p class="catalogo-eyebrow">¿Listo para empezar?</p>
+            <h2 class="catalogo-cta-title">Hablemos de tu proyecto</h2>
+            <p class="catalogo-cta-text">
+                Cuéntanos qué necesitas y te preparamos una propuesta personalizada sin costo ni compromiso.
+            </p>
+            <a href="https://api.whatsapp.com/send?phone=5215642377562" target="_blank" rel="noopener noreferrer"
+                class="rs-btn">Contactar por WhatsApp <span class="rs-btn-arrow"></span></a>
+        </div>
+    </section>
+
+</body>
+
+</html>
+
